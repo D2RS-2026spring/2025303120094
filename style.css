@@ -1,0 +1,113 @@
+/* 全局基础样式 */
+html {
+    font-family: "microsoft yahei", "PingFang SC", sans-serif;
+    font-size: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.auto {
+    margin: 0 auto;
+}
+
+.clearfix::after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+/* 顶部导航栏样式 */
+.top1 {
+    width: 1100px;
+    background-color: #105086;
+}
+
+.ul {
+    width: 900px;
+    float: left;
+    height: 30px;
+}
+
+.ul>li {
+    width: 150px;
+    height: 30px;
+    float: left;
+    text-align: center;
+    line-height: 30px;
+}
+
+/* 关于我标题样式 */
+.h3 {
+    width: 100px;
+    height: 35px;
+    margin: 30px auto 50px;
+    font-size: 30px;
+    position: relative;
+    color: #105086;
+}
+
+.h3 p {
+    width: 190px;
+    position: absolute;
+    right: -140px;
+    top: 18px;
+    color: #9bb6cc;
+    font-size: 16px;
+}
+
+/* 关于我核心内容布局（照片+个人信息） */
+.main1 {
+    width: 1000px;
+}
+
+.main1>div:first-child {
+    width: 330px;
+    height: 300px;
+    float: left;
+}
+
+.main1>div:first-child img {
+    width: 330px;
+    height: 300px;
+    border-radius: 8px;
+}
+
+.main1>div:last-child {
+    width: 670px;
+    height: 240px;
+    float: left;
+    box-sizing: border-box;
+    border: 1px solid #105086;
+    border-left: 0;
+    margin-top: 35px;
+    padding: 30px 0 0 100px;
+}
+
+.main1>div:last-child p {
+    font-size: 22px;
+    color: #105086;
+    line-height: 35px;
+}
+
+/* 底部页脚样式 */
+.footer {
+    width: 1100px;
+    height: 80px;
+    background-color: #105086;
+    color: #fff;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer p {
+    line-height: 40px;
+}
